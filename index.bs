@@ -860,10 +860,10 @@ For a non-continuous recognition it will hold only a single value.</p>
   <dd>The array of all current recognition results for this session.
   Specifically all final results that have been returned, followed by the current best hypothesis for all interim results.
   It must consist of zero or more final results followed by zero or more interim results.
-  On subsequent SpeechRecognitionResultEvent events, interim results may be overwritten by a newer interim result or by a final result or may be removed (when at the end of the "results" array and the array length decreases).
+  On subsequent {{SpeechRecognitionEvent}} events, interim results may be overwritten by a newer interim result or by a final result or may be removed (when at the end of the "results" array and the array length decreases).
   Final results must not be overwritten or removed.
-  All entries for indexes less than resultIndex must be identical to the array that was present when the last SpeechRecognitionResultEvent was raised.
-  All array entries (if any) for indexes equal or greater than resultIndex that were present in the array when the last SpeechRecognitionResultEvent was raised are removed and overwritten with new results.
+  All entries for indexes less than resultIndex must be identical to the array that was present when the last {{SpeechRecognitionEvent}} was raised.
+  All array entries (if any) for indexes equal or greater than resultIndex that were present in the array when the last {{SpeechRecognitionEvent}} was raised are removed and overwritten with new results.
   The length of the "results" array may increase or decrease, but must not be less than resultIndex.
   Note that when resultIndex equals results.length, no new results are returned, this may occur when the array length decreases to remove one or more interim results.</dd>
 </dl>
