@@ -1367,13 +1367,14 @@ These events do not bubble and are not cancelable.
 
       function reset() {
         recognizing = false;
+        button.disabled = false;
         button.innerHTML = "Click to Speak";
       }
 
       function toggleStartStop() {
         if (recognizing) {
           recognition.stop();
-          reset();
+          button.disabled = true;
         } else {
           recognition.start();
           recognizing = true;
@@ -1418,13 +1419,14 @@ These events do not bubble and are not cancelable.
 
       function reset() {
         recognizing = false;
+        button.disabled = false;
         button.innerHTML = "Click to Speak";
       }
 
       function toggleStartStop() {
         if (recognizing) {
           recognition.stop();
-          reset();
+          button.disabled = true;
         } else {
           recognition.start();
           recognizing = true;
