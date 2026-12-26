@@ -1096,17 +1096,17 @@ interface SpeechSynthesisVoice {
   (If called when the SpeechSynthesis instance was already in the non-paused state, it does nothing.)</dd>
 
   <dt><dfn method for=SpeechSynthesis>getVoices()</dfn> method</dt>
-  <dd>This method returns the available voices.
+  <dd>This method returns a sequence of {{SpeechSynthesisVoice}} objects representing the available voices.
   It is user agent dependent which voices are available.
   If there are no voices available, or if the list of available voices is not yet known (for example: server-side synthesis where the list is determined asynchronously),
-  then this method must return a SpeechSynthesisVoiceList of length zero.</dd>
+  then this method must return an empty sequence.</dd>
 </dl>
 
 <h4 id="tts-events">SpeechSynthesis Events</h4>
 
 <dl>
   <dt><dfn event for=SpeechSynthesis>voiceschanged</dfn> event</dt>
-  <dd>Fired when the contents of the SpeechSynthesisVoiceList, that the getVoices method will return, have changed.
+  <dd>Fired when the sequence of {{SpeechSynthesisVoice}} objects that {{SpeechSynthesis/getVoices()}} would return changes.
   Examples include: server-side synthesis where the list is determined asynchronously, or when client-side voices are installed/uninstalled.</dd>
 </dl>
 
