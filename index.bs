@@ -1412,8 +1412,8 @@ These events do not bubble and are not cancelable.
             interim += event.results[i][0].transcript;
           }
         }
-        final_span.innerHTML = final;
-        interim_span.innerHTML = interim;
+        final_span.textContent = final;
+        interim_span.textContent = interim;
       }
 
       function reset() {
@@ -1429,8 +1429,8 @@ These events do not bubble and are not cancelable.
           recognition.start();
           recognizing = true;
           button.innerHTML = "Click to Stop";
-          final_span.innerHTML = "";
-          interim_span.innerHTML = "";
+          final_span.textContent = "";
+          interim_span.textContent = "";
         }
       }
     &lt;/script&gt;
