@@ -938,7 +938,7 @@ This structure has the following attributes:</p>
   The user agent must ensure that the length attribute is set to the number of elements in the array.
   The user agent must ensure that the index order from smallest to largest matches the order in which grammars were added to the array.</dd>
 
-  <dt><dfn method for=SpeechGrammarList>addFromURI(<var>src</var>, <var>weight</var>)</dfn> method</dt>
+  <dt><dfn method for=SpeechGrammarList>addFromUri(<var>src</var>, <var>weight</var>)</dfn> method</dt>
   <dd>This method appends a grammar to the grammars array parameter based on URI.
   The URI for the grammar is specified by the <var>src</var> parameter, which represents the URI for the grammar.
   Note, some services may support builtin grammars that can be specified by URI.
