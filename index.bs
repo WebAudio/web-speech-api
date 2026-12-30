@@ -1062,7 +1062,7 @@ interface SpeechSynthesisVoice {
   <dt><dfn attribute for=SpeechSynthesis>paused</dfn> attribute</dt>
   <dd>This attribute is true when the global SpeechSynthesis instance is in the paused state.
   This state is independent of whether anything is in the queue.
-  The default state of a the global SpeechSynthesis instance for a new window is the non-paused state.</dd>
+  The default state of the global SpeechSynthesis instance for a new window is the non-paused state.</dd>
 </dl>
 
 <h4 id="tts-methods">SpeechSynthesis Methods</h4>
