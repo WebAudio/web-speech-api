@@ -808,7 +808,7 @@ For example, some implementations may fire <a event for=SpeechRecognition>audioe
 
 <dl>
   <dt><dfn attribute for=SpeechRecognitionResult>length</dfn> attribute</dt>
-  <dd>The long attribute represents how many n-best alternatives are represented in the item array.</dd>
+  <dd>The length attribute represents how many n-best alternatives are represented in the item array.</dd>
 
   <dt><dfn method for=SpeechRecognitionResult>item(<var>index</var>)</dfn> getter</dt>
   <dd>The item getter returns a SpeechRecognitionAlternative from the index into an array of n-best values.
